@@ -8,6 +8,6 @@ TODO list:
    [ ] 2010-2020 Relationship: https://www2.census.gov/geo/pdfs/maps-data/data/rel2020/tract/explanation_tab20_tract20_tract10.pdf  
    [ ] ids: https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html   
 
-* DATA:
+* DATA:  
    [ ] store data into `data/` (should be better outside of the repo but it will be fine for this exercice)  
    [ ] document data set   
