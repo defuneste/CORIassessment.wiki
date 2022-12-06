@@ -5,7 +5,7 @@ TODO list:
 ## stuff to read:  
 * [ ] CORI publication: https://ruralinnovation.us/blog/defining-rural-america/   
 * [x] RUCA publication: https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes/documentation/  
-* [ ] 2010-2020 Relationship: https://www2.census.gov/geo/pdfs/maps-data/data/rel2020/tract/explanation_tab20_tract20_tract10.pdf  
+* [x] 2010-2020 Relationship: https://www2.census.gov/geo/pdfs/maps-data/data/rel2020/tract/explanation_tab20_tract20_tract10.pdf  
 * [ ] ids: https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html   
 
 ## DATA:  
@@ -15,5 +15,17 @@ TODO list:
 * [ ] 2020 census tract to 2010 census tract relationship file       
 * [ ] document data sets  
 
-## wrangle data
- 
+## Wrangle data
+
+[x] Merge RUCA and 2010
+
+### Tract without change: 
+
+[ ] Distribution in rural / not rural
+
+### Tract with change, Potential ideas:
+
+- Test secondary RUCA
+- "Queen" relationship with neighbors (w/o or w weight)
+- Use the same data\methodology than RUCA to get the result for 20200  
+- Redo the intersect to work with Sparse geometry binary predicate list instead of "relationship table"  
