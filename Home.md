@@ -9,11 +9,11 @@ TODO list:
 * [ ] ids: https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html   
 
 ## DATA:  
-* [ ] store and format data into `data/` (should be better outside of the repo but it will be fine for this exercise) 
+* [x] store and format data into `data/` (should be better outside of the repo but it will be fine for this exercise) 
 * [x] census 2010, 2020
 * [x] RUCA 
-* [ ] 2020 census tract to 2010 census tract relationship file       
-* [ ] document data sets  
+* [x] 2020 census tract to 2010 census tract relationship file       
+* [x] document data sets  
 
 ## Wrangle data
 
