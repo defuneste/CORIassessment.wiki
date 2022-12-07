@@ -17,15 +17,16 @@ TODO list:
 
 ## Wrangle data
 
-[x] Merge RUCA and 2010
+* [x] Merge RUCA and 2010
 
 ### Tract without change: 
 
-[ ] Distribution in rural / not rural
+* [ ] Define w/o change (prob. allow a small % of change)
+* [ ] Distribution in rural / not rural
 
 ### Tract with change, Potential ideas:
 
-- Test secondary RUCA
+- Test secondary RUCA -> not in this assignment 
 - "Queen" relationship with neighbors (w/o or w weight)
-- Use the same data\methodology than RUCA to get the result for 20200  
-- Redo the intersect to work with Sparse geometry binary predicate list instead of "relationship table"  
+- Use the same data\methodology than RUCA to get the result for 2020 
+- Redo the intersect to work with Sparse geometry binary predicate list instead of "relationship table"  (also allow to use other spatial predicate than intersect)
