@@ -21,8 +21,8 @@ TODO list:
 
 ### Tract without change: 
 
-* [ ] Define w/o change (prob. allow a small % of change)
-* [ ] Distribution in rural / not rural
+* [x] Define w/o change (prob. allow a small % of change)
+* [x] Distribution in rural / not rural
 
 ### Tract with change, Potential ideas:
 
