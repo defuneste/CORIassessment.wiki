@@ -3,10 +3,10 @@ Welcome to the senior-data-engineer-assessment wiki!
 TODO list:
 
 ## stuff to read:  
-* [ ] CORI publication: https://ruralinnovation.us/blog/defining-rural-america/   
+* [x] CORI publication: https://ruralinnovation.us/blog/defining-rural-america/   
 * [x] RUCA publication: https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes/documentation/  
 * [x] 2010-2020 Relationship: https://www2.census.gov/geo/pdfs/maps-data/data/rel2020/tract/explanation_tab20_tract20_tract10.pdf  
-* [ ] ids: https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html   
+* [x] ids: https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html   
 
 ## DATA:  
 * [x] store and format data into `data/` (should be better outside of the repo but it will be fine for this exercise) 
@@ -17,12 +17,12 @@ TODO list:
 
 ## Wrangle data
 
-* [x] Merge RUCA and 2010
+* [x] Merge RUCA and 2010 -> prob not needed
 
 ### Tract without change: 
 
 * [x] Define w/o change (prob. allow a small % of change)
-* [x] Distribution in rural / not rural
+* [x] I went with percentage of rural cover in 2010 as basis 
 
 ### Tract with change, Potential ideas:
 
